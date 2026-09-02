@@ -1,6 +1,6 @@
 .env
 db.sqlite3
-django_env/
+.venv/
 __pycache__/
 *.pyc
 *.pyo
