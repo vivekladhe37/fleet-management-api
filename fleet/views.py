@@ -18,7 +18,7 @@ class RobotViewSet(viewsets.ModelViewSet):
         mission = Mission.objects.create(
             robot=robot,
             command=serializer.validated_data['command'],
-            destination=serializer.validated_data.get('destination', '')
+            destination=serializer.validated_data.get('destination', None)
         )
         return Response({'mission_id' : mission.id}, status=status.HTTP_202_ACCEPTED)
 
